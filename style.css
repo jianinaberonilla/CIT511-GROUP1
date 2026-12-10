@@ -18,6 +18,7 @@ h1,h2,h3,h4,h5,.navbar-brand{font-family:'Inter',sans-serif;font-weight:500;lett
 .steps h5{font-size:1rem}
 .steps p{color:var(--muted);font-size:.9rem;margin:0}
 footer{background:var(--green);color:#c9d8ce;font-size:.85rem;padding:1.5rem 0}
+
 /* PART 1: NAVBAR | Owner: ABE */
 .navbar{position:sticky;top:0;z-index:1030}
 .navbar-brand{color:#fff}
