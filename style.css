@@ -178,3 +178,24 @@ footer {
         padding: 4.5rem 0
     }
 }
+
+/* PART 3: PLANT CARDS | Owner: GUINTO */
+.plant-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 0;
+    transition: border-color .2s
+}
+
+.plant-card:hover {
+    border-color: var(--green)
+}
+
+.plant-card .card-title {
+    margin-bottom: .35rem
+}
+
+.plant-card .meta {
+    color: var(--muted);
+    font-size: .85rem
+}
