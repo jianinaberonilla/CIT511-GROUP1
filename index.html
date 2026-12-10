@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlantPal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-forest">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">PlantPal</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="hero block">
+    <div class="container">
+        <h1>Never forget<br>to water again</h1>
+        <p class="my-4">PlantPal reminds you when to water each of your plants so they stay healthy.</p>
+        <a href="#plants" class="btn btn-forest">Get Started</a>
+    </div>
+</header>
+
+<main class="block soft" id="plants">
+<div class="container">
+    <h2 class="section-title">Our plants</h2>
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card plant-card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Monstera</h5>
+                    <p class="card-text mb-1">Bright, indirect light.</p>
+                    <span class="meta">Water every 9 days</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card plant-card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Snake Plant</h5>
+                    <p class="card-text mb-1">Tolerates low light.</p>
+                    <span class="meta">Water every 12 days</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card plant-card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Pothos</h5>
+                    <p class="card-text mb-1">Grows well indoors.</p>
+                    <span class="meta">Water every 4 days</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</main>
+
+<section class="block" id="about">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-12 col-md-4"><h2>Simple plant care</h2></div>
+            <div class="col-12 col-md-8 steps">
+                <div class="row g-4">
+                    <div class="col-12 col-md-4"><h5>Humidity</h5><p>Keep moisture at the right level.</p></div>
+                    <div class="col-12 col-md-4"><h5>Pests</h5><p>Spot problems early.</p></div>
+                    <div class="col-12 col-md-4"><h5>Pruning</h5><p>Trim growth so plants stay strong.</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">&copy; 2026 PlantPal</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

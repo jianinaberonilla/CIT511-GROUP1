@@ -1,0 +1,27 @@
+:root{--green:#0f3d27;--white:#fff;--soft:#f3f4f0;--line:#d9ddd5;--muted:#5d6b62}
+body{font-family:'Inter',sans-serif;background:var(--white);color:#1a1f1c;font-weight:400}
+h1,h2,h3,h4,h5,.navbar-brand{font-family:'Inter',sans-serif;font-weight:500;letter-spacing:-.01em;color:var(--green)}
+.bg-forest{background:var(--green)!important}
+.navbar-brand{color:#fff}
+.navbar .nav-link{color:#c9d8ce;font-size:.9rem}
+.navbar .nav-link.active,.navbar .nav-link:hover{color:#fff}
+.btn-forest{background:var(--green);color:#fff;border-radius:0;padding:.65rem 1.6rem;font-size:.9rem}
+.btn-forest:hover{background:#1c5a3a;color:#fff}
+.block{padding:5rem 0;border-bottom:1px solid var(--line)}
+.block.soft{background:var(--soft)}
+.hero h1{font-size:clamp(2.2rem,6vw,3.5rem);line-height:1.1;font-weight:500}
+.hero p{color:var(--muted);max-width:32rem}
+.section-title{font-size:1.5rem;margin-bottom:2rem}
+.plant-card{background:var(--white);border:1px solid var(--line);border-radius:0}
+.plant-card:hover{border-color:var(--green)}
+.plant-card .meta{color:var(--muted);font-size:.85rem}
+.steps h5{font-size:1rem}
+.steps p{color:var(--muted);font-size:.9rem;margin:0}
+footer{background:var(--green);color:#c9d8ce;font-size:.85rem;padding:1.5rem 0}
+/* PART 1: NAVBAR | Owner: ABE */
+.navbar{position:sticky;top:0;z-index:1030}
+.navbar-brand{color:#fff}
+.navbar .nav-link{color:#c9d8ce;font-size:.9rem;transition:color .2s}
+.navbar .nav-link.active,.navbar .nav-link:hover{color:#fff}
+.navbar-toggler{border-color:rgba(255,255,255,.35)}
+.navbar a:focus-visible,.navbar-toggler:focus-visible{outline-color:#fff}
