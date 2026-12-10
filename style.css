@@ -222,3 +222,29 @@ footer {
     color: var(--muted);
     font-size: .85rem
 }
+
+/* PART 4: ABOUT + FOOTER | Owner: ENRIQUEZ */
+
+.steps h5 {
+    font-size: 1rem;
+    margin-bottom: .35rem
+}
+
+.steps p {
+    color: var(--muted);
+    font-size: .9rem;
+    margin: 0
+}
+
+footer {
+    background: var(--green);
+    color: #c9d8ce;
+    font-size: .85rem;
+    padding: 1.5rem 0;
+    text-align: center
+}
+
+footer .group {
+    color: #fff
+}
+
